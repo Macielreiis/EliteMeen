@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Men – Joias Masculinas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ELITE MEN</div>
+    <nav>
+        <a href="#home">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+    </nav>
+    <div class="cart-icon" onclick="toggleCart()">
+        🛒 <span id="cart-count">0</span>
+    </div>
+</header>
+
+<section id="home" class="banner">
+    <h1>Joias Masculinas de Luxo</h1>
+    <p>Correntes, anéis, pulseiras e acessórios premium.</p>
+    <a class="btn" href="#produtos">Ver Coleção</a>
+</section>
+
+<section id="produtos" class="produtos">
+    <h2>Nossos Produtos</h2>
+
+    <div class="grid-produtos">
+
+        <div class="produto">
+            <img src="https://images.unsplash.com/photo-1600180758890-6e6bdfb98fd2" alt="Corrente Masculina">
+            <h3>Corrente de Aço Inoxidável</h3>
+            <p class="preco">199.90</p>
+            <button onclick="addToCart(this)">Adicionar ao Carrinho</button>
+        </div>
+
+        <div class="produto">
+            <img src="https://images.unsplash.com/photo-1603297631989-a232c8acb68d" alt="Anel Masculino">
+            <h3>Anel Viking Prata</h3>
+            <p class="preco">149.90</p>
+            <button onclick="addToCart(this)">Adicionar ao Carrinho</button>
+        </div>
+
+        <div class="produto">
+            <img src="https://images.unsplash.com/photo-1588516838150-9ff0c45a2b00" alt="Pulseira Masculina">
+            <h3>Pulseira de Couro Trançado</h3>
+            <p class="preco">129.90</p>
+            <button onclick="addToCart(this)">Adicionar ao Carrinho</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="sobre" class="sobre">
+    <h2>Sobre Nós</h2>
+    <p>
+        A Elite Men produz joias masculinas com design exclusivo, materiais resistentes e acabamento de luxo.
+    </p>
+</section>
+
+<section id="contato" class="contato">
+    <h2>Contato</h2>
+    <p>Email: contato@elitemen.com</p>
+    <p>Instagram: @elitemen</p>
+</section>
+
+<footer>© 2025 Elite Men – Todos os direitos reservados.</footer>
+
+<div id="cart" class="cart">
+    <h3>Seu Carrinho</h3>
+    <ul id="cart-items"></ul>
+    <p class="total">Total: R$ <span id="cart-total">0.00</span></p>
+    <button class="btn" onclick="checkout()">Finalizar Compra</button>
+</div>
+
+<div id="checkout-modal" class="modal">
+    <div class="modal-content">
+        <h2>Checkout</h2>
+        <p>Preencha os dados para finalizar.</p>
+        <input type="text" placeholder="Seu nome">
+        <input type="email" placeholder="Seu email">
+        <button class="btn" onclick="finishOrder()">Confirmar Pedido</button>
+        <button class="btn-cancel" onclick="closeModal()">Cancelar</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
